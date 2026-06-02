@@ -36,6 +36,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# local storage backend (when STORAGE_BACKEND=local)
+/.storage
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

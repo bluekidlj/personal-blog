@@ -1,0 +1,83 @@
+{
+  "site": {
+    "name": "Personal Blog",
+    "tagline": "Write something, let the world see."
+  },
+  "nav": {
+    "home": "Home",
+    "resume": "Resume",
+    "posts": "Posts",
+    "admin": "Admin"
+  },
+  "home": {
+    "heroTitle": "Hi, I'm {name}",
+    "heroSubtitle": "Engineer / Writer / Lifelong Learner",
+    "viewResume": "View resume",
+    "browsePosts": "Browse posts",
+    "recentPosts": "Recent posts"
+  },
+  "resume": {
+    "title": "Resume",
+    "summary": "Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "posts": {
+    "title": "All posts",
+    "all": "All",
+    "byCategory": "Category: {category}",
+    "byTag": "Tag: {tag}",
+    "readMore": "Read more",
+    "publishedOn": "Published on {date}",
+    "category": "Category",
+    "tag": "Tag",
+    "empty": "No posts yet. Stay tuned."
+  },
+  "footer": {
+    "builtWith": "Built with Next.js, deployed on Vercel"
+  },
+  "admin": {
+    "title": "Admin",
+    "dashboard": "Dashboard",
+    "posts": "Posts",
+    "resume": "Resume",
+    "images": "Images",
+    "newPost": "New post",
+    "editPost": "Edit post",
+    "deletePost": "Delete post",
+    "logout": "Log out",
+    "title": "Title",
+    "slug": "Slug",
+    "category": "Category",
+    "tags": "Tags",
+    "summary": "Summary",
+    "date": "Date",
+    "language": "Language",
+    "content": "Content",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "confirmDelete": "Confirm delete? This cannot be undone.",
+    "saveSuccess": "Saved",
+    "saveError": "Save failed",
+    "slugConflict": "This slug already exists. Please choose another.",
+    "noPosts": "No posts yet",
+    "backToList": "Back to list"
+  },
+  "login": {
+    "title": "Admin login",
+    "password": "Password",
+    "submit": "Sign in",
+    "wrong": "Wrong password",
+    "backToSite": "Back to site"
+  },
+  "common": {
+    "loading": "Loading…",
+    "error": "Something went wrong",
+    "notFound": "Not found",
+    "back": "Back"
+  }
+}
